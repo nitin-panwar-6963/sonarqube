@@ -1,0 +1,11 @@
+
+services:
+  - type: web
+    name: sonarqube
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: SONAR_WEB_PORT
+        value: "9000"
